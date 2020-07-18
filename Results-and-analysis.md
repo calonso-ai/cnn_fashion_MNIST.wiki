@@ -16,3 +16,6 @@ First created model consists in a deep convolutional neural network featured wit
 
 -A dense layer with softmax activation.
 
+Below graph represents train and test set accuracy evolution after 12 epochs.
+
+![Accuracy evolution](https://user-images.githubusercontent.com/42323322/87850839-8740cb00-c8f3-11ea-9d0d-c2349ed702cd.png)

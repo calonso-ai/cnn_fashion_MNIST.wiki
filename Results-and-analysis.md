@@ -31,8 +31,8 @@ Below graphs represent train and test set accuracy and loss function evolution a
 
 
 To close analysis chapter, given the size of the dataset, we use test set both to validate and to evaluate
-the model. In the evaluation phase, we observe that for the deep cnn model we obtain an accuracy of 91.62%,
-while for the mini-VGG model we get 93.10% accuracy. We can affirm that the mini-VGG model classification ability is higher than deep cnn model, therefore, the model will have higher predictive ability.
+the model. In the evaluation phase, we observe that for the **deep cnn model** we obtain an **accuracy of 91.62%**,
+while for the **mini-VGG model** we get **93.10% accuracy**. We can affirm that the mini-VGG model classification ability is higher than deep cnn model, therefore, the model will have higher predictive ability.
 
 In the case of the error, we observe in the graph "Loss mini-VGG", that lower values are reached before than in the model
 deep cnn. As it is already known, a lower value of the loss parameter is associated with a better predictive ability of the

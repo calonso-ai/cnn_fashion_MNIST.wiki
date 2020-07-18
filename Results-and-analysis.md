@@ -1,6 +1,6 @@
 This project is about the design and creation of two deep learning models, which goal is classifying fashion MNIST data. 
 
-First created model consist in a deep convolutional neural network featured with:
+First created model consists in a deep convolutional neural network featured with:
 
 -Two convolution layers of 32 and 64 kernels, size 3x3 and stride 1, both with ReLU activation.
 
